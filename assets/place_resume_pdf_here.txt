@@ -1,0 +1,4 @@
+INSTRUCTIONS:
+1. Please place your actual PDF resume in this folder ("assets/").
+2. Rename your resume file to: "Venkata_Manikanta_Resume.pdf".
+3. Once placed, the "Download Resume" CTA button on your portfolio website will download your actual resume seamlessly!

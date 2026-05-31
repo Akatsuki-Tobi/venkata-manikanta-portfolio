@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.title">Venkata Manikanta | Portfolio | Software Engineer & AI Enthusiast</title>
+  <meta name="description" content="Personal portfolio of Venkata Manikanta, a Computer Science student at SRM University AP. Full-Stack Developer, AI Enthusiast, and JLPT N3 certified. Seeking software engineering opportunities globally and in Japan.">
+  <meta name="author" content="Venkata Manikanta">
+  
+  <!-- SEO Keywords / Open Graph / Twitter Cards -->
+  <meta name="keywords" content="Software Engineer, Full Stack Developer, React Developer, Node.js Developer, Java Developer, Python Developer, Machine Learning Engineer, Japan Jobs, JLPT N3, MongoDB Developer, Computer Science Graduate">
+  <meta property="og:title" content="Venkata Manikanta | Software Engineer Portfolio">
+  <meta property="og:description" content="Computer Science student specializing in Full-Stack, Database Design, and AI. JLPT N3 & MongoDB Associate Developer Certified.">
+  <meta property="og:type" content="website">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons for clean corporate visuals -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS link -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="dark-theme">
+
+  <!-- Professional Loading Screen -->
+  <div id="loader" class="loader-wrapper">
+    <div class="loader-spinner"></div>
+    <span class="loader-logo">VM</span>
+  </div>
+
+  <!-- Browser Language Suggestion Hint (Polite Japanese Greeting) -->
+  <div id="lang-hint" class="lang-hint-banner" style="display: none;">
+    <div class="lang-hint-content">
+      <i class="fa-solid fa-language hint-icon"></i>
+      <span data-i18n="i18nHint.message">Would you like to view this website in Japanese?</span>
+    </div>
+    <div class="lang-hint-actions">
+      <button id="btn-switch-ja" class="btn-hint-yes" data-i18n="i18nHint.yes">日本語に切り替える</button>
+      <button id="btn-close-hint" class="btn-hint-no" aria-label="Close suggestion"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+  </div>
+
+  <!-- Sticky Fixed Premium Navigation -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="#home" class="logo">
+        <span class="logo-box">VM</span>
+        <span class="logo-text">Manikanta</span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <ul>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#strengths" data-i18n="nav.strengths">Strengths</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#timeline" data-i18n="nav.timeline">Education & Certs</a></li>
+          <li><a href="#journey" data-i18n="nav.journey">Japan Journey</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Controls (i18n & Theme Toggle) -->
+      <div class="header-controls">
+        <!-- Unified Premium Language Switcher -->
+        <div class="lang-switcher" role="group" aria-label="Language selection">
+          <button id="lang-en" class="btn-lang active" aria-label="Switch to English">EN</button>
+          <span class="divider">/</span>
+          <button id="lang-ja" class="btn-lang" aria-label="Switch to Japanese">日本語</button>
+        </div>
+
+        <!-- Light/Dark Mode Switcher -->
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="menu-toggle" class="mobile-menu-btn" aria-label="Open mobile menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Dropdown Menu -->
+  <div id="mobile-nav" class="mobile-nav-menu">
+    <ul>
+      <li><a href="#about" data-i18n="nav.about">About</a></li>
+      <li><a href="#strengths" data-i18n="nav.strengths">Strengths</a></li>
+      <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+      <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+      <li><a href="#timeline" data-i18n="nav.timeline">Education & Certs</a></li>
+      <li><a href="#journey" data-i18n="nav.journey">Japan Journey</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <!-- Subtle Japanese-inspired background graphic elements -->
+      <div class="japanese-background-grid">
+        <span class="jp-watermark jp-watermark-left">技術</span>
+        <span class="jp-watermark jp-watermark-right">改善</span>
+      </div>
+
+      <div class="section-container">
+        <div class="hero-content">
+          <!-- Premium Recruiter-Focused Badges -->
+          <div class="badge-row">
+            <span class="badge badge-primary"><i class="fa-solid fa-graduation-cap"></i> SRM AP CSE</span>
+            <span class="badge badge-success"><i class="fa-solid fa-award"></i> CGPA: 8.66</span>
+            <span class="badge badge-accent" data-i18n="hero.badgeN3"><i class="fa-solid fa-globe"></i> JLPT N3 Certified</span>
+            <span class="badge badge-mongodb" data-i18n="hero.badgeMongo"><i class="fa-solid fa-leaf"></i> MongoDB Developer</span>
+          </div>
+
+          <h2 class="hero-greeting"><span data-i18n="hero.greeting">Hello, I am</span> <strong class="highlight-name" data-i18n="hero.name">Venkata Manikanta</strong></h2>
+          
+          <h1 class="hero-headline" data-i18n="hero.headline">Building Reliable Software Solutions Through Continuous Learning and Innovation</h1>
+          
+          <p class="hero-subheadline" data-i18n="hero.subheadline">Computer Science & Engineering student specializing in Full-Stack Development, Database Systems, and AI-Driven Solutions with a strong commitment to quality, collaboration, and continuous improvement (Kaizen).</p>
+          
+          <!-- Recruiter Call to Action Buttons -->
+          <div class="cta-group">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">View Projects</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">Contact Me</a>
+            <a href="assets/Venkata_Manikanta_Resume.pdf" class="btn btn-tertiary" download id="btn-download-resume">
+              <span data-i18n="hero.ctaResume">Download Resume</span> <i class="fa-solid fa-arrow-down-long download-arrow"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <a href="#about" aria-label="Scroll Down"><i class="fa-solid fa-chevron-down scroll-arrow"></i></a>
+      </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="section-container">
+        <h2 class="section-title" data-i18n="about.title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text-content">
+            <p class="about-lead-text" data-i18n="about.lead">A passionate Computer Science student dedicated to engineering excellence, systematic problem solving, and long-term value creation.</p>
+            <p data-i18n="about.p1">I am a Computer Science and Engineering student at SRM University AP with hands-on experience in web development, database systems, and machine learning projects. I enjoy solving practical problems through technology and continuously improving my skills through self-learning and project development.</p>
+            <p data-i18n="about.p2">My experience in software development and Japanese language learning has strengthened my discipline, adaptability, and cross-cultural communication abilities.</p>
+            <p data-i18n="about.p3">I aspire to contribute to organizations that value innovation, teamwork, technical excellence, and long-term growth. Embracing the philosophy of Kaizen (continuous improvement), I approach every project with dedication, attention to detail, and a commitment to high-quality code.</p>
+          </div>
+          <div class="about-sidebar-card">
+            <div class="avatar-block">
+              <div class="avatar-placeholder">
+                <i class="fa-solid fa-user-tie"></i>
+              </div>
+              <h3 data-i18n="hero.name">Venkata Manikanta</h3>
+              <p class="sidebar-title" data-i18n="hero.tagline">Software Engineer | Full-Stack Developer | AI & Data Enthusiast</p>
+            </div>
+            <div class="sidebar-details">
+              <div class="detail-item">
+                <span class="label"><i class="fa-solid fa-location-dot"></i> <span data-i18n="contact.location">Location</span></span>
+                <span class="val" data-i18n="contact.locationVal">Andhra Pradesh, India</span>
+              </div>
+              <div class="detail-item">
+                <span class="label"><i class="fa-solid fa-envelope"></i> <span data-i18n="contact.email">Email</span></span>
+                <span class="val">manikanta.venkata@outlook.com</span>
+              </div>
+              <div class="detail-item">
+                <span class="label"><i class="fa-solid fa-graduation-cap"></i> B.Tech</span>
+                <span class="val">SRM AP CSE (2026)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE STRENGTHS -->
+    <section id="strengths" class="strengths-section scroll-reveal">
+      <div class="section-container">
+        <h2 class="section-title" data-i18n="strengths.title">Core Strengths</h2>
+        <p class="section-subtitle" data-i18n="strengths.subtitle">Professional competencies and engineering values I bring to a team</p>
+        
+        <div class="strengths-grid">
+          <!-- Strength 1 -->
+          <div class="strength-card">
+            <div class="strength-icon"><i class="fa-solid fa-layer-group"></i></div>
+            <h3 data-i18n="strengths.fullstack.title">Full-Stack Development</h3>
+            <p data-i18n="strengths.fullstack.desc">Building cohesive web applications from modular responsive frontends to secure robust backend architectures.</p>
+          </div>
+          <!-- Strength 2 -->
+          <div class="strength-card">
+            <div class="strength-icon"><i class="fa-solid fa-database"></i></div>
+            <h3 data-i18n="strengths.database.title">Database Design</h3>
+            <p data-i18n="strengths.database.desc">Structuring clean schemas, writing optimized SQL/NoSQL queries, and ensuring data integrity and fast retrieval.</p>
+          </div>
+          <!-- Strength 3 -->
+          <div class="strength-card">
+            <div class="strength-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3 data-i18n="strengths.problemsolving.title">Problem Solving</h3>
+            <p data-i18n="strengths.problemsolving.desc">Analyzing algorithmic complexities, optimizing structures, and resolving technical bottlenecks systematically.</p>
+          </div>
+          <!-- Strength 4 -->
+          <div class="strength-card">
+            <div class="strength-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <h3 data-i18n="strengths.machinelearning.title">Machine Learning</h3>
+            <p data-i18n="strengths.machinelearning.desc">Implementing predictive models, pre-processing unbalanced datasets, and applying deep learning algorithms.</p>
+          </div>
+          <!-- Strength 5 -->
+          <div class="strength-card">
+            <div class="strength-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3 data-i18n="strengths.cybersecurity.title">Cybersecurity Awareness</h3>
+            <p data-i18n="strengths.cybersecurity.desc">Integrating defensive design patterns, encryption, and secure APIs to protect system and patient data (IoMT).</p>
+          </div>
+          <!-- Strength 6 -->
+          <div class="strength-card">
+            <div class="strength-icon"><i class="fa-solid fa-chart-line-up"></i></div>
+            <h3 data-i18n="strengths.kaizen.title">Continuous Improvement (Kaizen)</h3>
+            <p data-i18n="strengths.kaizen.desc">Constantly evaluating and refining code quality, processes, and personal skills to achieve higher standards.</p>
+          </div>
+          <!-- Strength 7 -->
+          <div class="strength-card">
+            <div class="strength-icon"><i class="fa-solid fa-users"></i></div>
+            <h3 data-i18n="strengths.collaboration.title">Team Collaboration</h3>
+            <p data-i18n="strengths.collaboration.desc">Active listening, clear documentation, and working constructively across multidisciplinary engineering teams.</p>
+          </div>
+          <!-- Strength 8 -->
+          <div class="strength-card">
+            <div class="strength-icon"><i class="fa-solid fa-comments"></i></div>
+            <h3 data-i18n="strengths.crosscultural.title">Cross-Cultural Communication</h3>
+            <p data-i18n="strengths.crosscultural.desc">Bridging diverse teams and technical concepts smoothly, supported by bilingual capabilities in English and Japanese.</p>
+          </div>
+          <!-- Strength 9 -->
+          <div class="strength-card">
+            <div class="strength-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3 data-i18n="strengths.fastlearning.title">Fast Learning</h3>
+            <p data-i18n="strengths.fastlearning.desc">Rapidly mastering new programming paradigms, frameworks, and business logic with discipline and curiosity.</p>
+          </div>
+          <!-- Strength 10 -->
+          <div class="strength-card">
+            <div class="strength-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h3 data-i18n="strengths.quality.title">Quality-Oriented Development</h3>
+            <p data-i18n="strengths.quality.desc">Focusing on clean, readable, well-commented, and maintainable code adhering to industry best practices.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section id="skills" class="skills-section scroll-reveal">
+      <div class="section-container">
+        <h2 class="section-title" data-i18n="skills.title">Technical Skills</h2>
+        <p class="section-subtitle" data-i18n="skills.subtitle">My engineering toolkit across software stacks and tools</p>
+        
+        <div class="skills-container-grid">
+          <!-- Column 1 -->
+          <div class="skill-category-block">
+            <h3 data-i18n="skills.languages">Programming Languages</h3>
+            <div class="skill-tags-grid">
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">C</span>
+              <span class="skill-tag">C++</span>
+            </div>
+          </div>
+          <!-- Column 2 -->
+          <div class="skill-category-block">
+            <h3 data-i18n="skills.frontend">Frontend</h3>
+            <div class="skill-tags-grid">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">React.js</span>
+              <span class="skill-tag">Bootstrap</span>
+            </div>
+          </div>
+          <!-- Column 3 -->
+          <div class="skill-category-block">
+            <h3 data-i18n="skills.backend">Backend</h3>
+            <div class="skill-tags-grid">
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">PHP</span>
+            </div>
+          </div>
+          <!-- Column 4 -->
+          <div class="skill-category-block">
+            <h3 data-i18n="skills.databases">Databases</h3>
+            <div class="skill-tags-grid">
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">Oracle Database</span>
+              <span class="skill-tag">SQL</span>
+            </div>
+          </div>
+          <!-- Column 5 -->
+          <div class="skill-category-block">
+            <h3 data-i18n="skills.softwareEngineering">Software Engineering</h3>
+            <div class="skill-tags-grid">
+              <span class="skill-tag">Data Structures & Algorithms</span>
+              <span class="skill-tag">Object-Oriented Programming (OOP)</span>
+              <span class="skill-tag">CRUD Development</span>
+              <span class="skill-tag">API Integration</span>
+            </div>
+          </div>
+          <!-- Column 6 -->
+          <div class="skill-category-block">
+            <h3 data-i18n="skills.aiSecurity">AI & Security</h3>
+            <div class="skill-tags-grid">
+              <span class="skill-tag">Machine Learning</span>
+              <span class="skill-tag">GRU Networks</span>
+              <span class="skill-tag">SMOTE</span>
+              <span class="skill-tag">IoMT Security</span>
+            </div>
+          </div>
+          <!-- Column 7 -->
+          <div class="skill-category-block">
+            <h3 data-i18n="skills.tools">Tools & Environments</h3>
+            <div class="skill-tags-grid">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">Postman</span>
+              <span class="skill-tag">MongoDB Atlas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects-section scroll-reveal">
+      <div class="section-container">
+        <h2 class="section-title" data-i18n="projects.title">Featured Engineering Projects</h2>
+        <p class="section-subtitle" data-i18n="projects.subtitle">Recent technical projects showcasing database design, full-stack, and machine learning architectures</p>
+        
+        <!-- Interactive Project Filter Controls -->
+        <div class="project-filters" role="group" aria-label="Filter Projects">
+          <button class="filter-btn active" data-filter="all" data-i18n="projects.filterAll">All</button>
+          <button class="filter-btn" data-filter="fullstack" data-i18n="projects.filterFullstack">Full-Stack & Web</button>
+          <button class="filter-btn" data-filter="database" data-i18n="projects.filterData">Database & Systems</button>
+          <button class="filter-btn" data-filter="ai" data-i18n="projects.filterAI">AI & CyberSecurity</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 (AI & Security) -->
+          <div class="project-card" data-category="ai">
+            <div class="project-header">
+              <div class="project-icon"><i class="fa-solid fa-shield-medical"></i></div>
+              <div class="project-meta-links">
+                <a href="https://github.com/manikanta-venkata" target="_blank" class="project-link" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="project-link demo-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="projects.iomt.title">Secure IoMT Anomaly Detection System (GRU-SRAC)</h3>
+              <p data-i18n="projects.iomt.desc">Developed a privacy-preserving anomaly detection framework for Internet of Medical Things environments using GRU-based deep learning and SMOTE-based data balancing techniques.</p>
+              
+              <div class="project-highlights">
+                <span class="highlights-title" data-i18n="projects.tagHighlight">Key Features:</span>
+                <ul class="highlights-list">
+                  <li data-i18n="projects.iomt.h1">GRU Network</li>
+                  <li data-i18n="projects.iomt.h2">SMOTE</li>
+                  <li data-i18n="projects.iomt.h3">Healthcare Security</li>
+                  <li data-i18n="projects.iomt.h4">Cybersecurity</li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-footer-tags">
+              <span class="tech-tag">GRU</span>
+              <span class="tech-tag">SMOTE</span>
+              <span class="tech-tag">Cybersecurity</span>
+              <span class="tech-tag">ML</span>
+            </div>
+          </div>
+
+          <!-- Project 2 (Fullstack) -->
+          <div class="project-card" data-category="fullstack">
+            <div class="project-header">
+              <div class="project-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+              <div class="project-meta-links">
+                <a href="https://github.com/manikanta-venkata" target="_blank" class="project-link" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="project-link demo-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="projects.grocery.title">Grocery Web Application</h3>
+              <p data-i18n="projects.grocery.desc">Built a full-stack grocery management platform with shopping cart functionality, order management, inventory administration, and real-time data updates.</p>
+              
+              <div class="project-highlights">
+                <span class="highlights-title" data-i18n="projects.tagHighlight">Key Features:</span>
+                <ul class="highlights-list">
+                  <li data-i18n="projects.grocery.h1">Full Stack</li>
+                  <li data-i18n="projects.grocery.h2">CRUD Operations</li>
+                  <li data-i18n="projects.grocery.h3">Real-Time Updates</li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-footer-tags">
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Bootstrap</span>
+              <span class="tech-tag">JSON Server</span>
+            </div>
+          </div>
+
+          <!-- Project 3 (Database) -->
+          <div class="project-card" data-category="database">
+            <div class="project-header">
+              <div class="project-icon"><i class="fa-solid fa-user-graduate"></i></div>
+              <div class="project-meta-links">
+                <a href="https://github.com/manikanta-venkata" target="_blank" class="project-link" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="project-link demo-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="projects.student.title">Student Performance Management System</h3>
+              <p data-i18n="projects.student.desc">Designed and developed a Java desktop application integrated with Oracle Database for managing academic records through advanced filtering and CRUD functionality.</p>
+              
+              <div class="project-highlights">
+                <span class="highlights-title" data-i18n="projects.tagHighlight">Key Features:</span>
+                <ul class="highlights-list">
+                  <li data-i18n="projects.student.h1">Database Design</li>
+                  <li data-i18n="projects.student.h2">Enterprise Development</li>
+                  <li data-i18n="projects.student.h3">Data Management</li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-footer-tags">
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">Oracle DB</span>
+              <span class="tech-tag">SQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JAPAN JOURNEY SECTION -->
+    <section id="journey" class="journey-section scroll-reveal">
+      <div class="section-container">
+        <div class="journey-grid">
+          <div class="journey-visual">
+            <div class="circle-graphic">
+              <!-- Elegant clean stylized outline circle representing Japanese flag aesthetic in modern design -->
+              <div class="sun-circle"></div>
+              <span class="kanji-large">日本</span>
+            </div>
+          </div>
+          <div class="journey-text">
+            <h2 class="section-title text-left" data-i18n="journey.title">My Journey Toward Working in Japan</h2>
+            <p class="journey-lead" data-i18n="journey.lead">Bridging Indian Engineering Innovation with Japan's Monozukuri & Quality Culture</p>
+            <p data-i18n="journey.p1">My interest in Japan extends beyond technology. Through studying the Japanese language and culture, I have developed a deep appreciation for values such as discipline, teamwork, respect, quality, and continuous improvement (Kaizen).</p>
+            <p data-i18n="journey.p2">Achieving JLPT N3 certification has strengthened my cross-cultural communication abilities and reinforced my goal of contributing to Japanese organizations while continuing to grow as a software engineer.</p>
+            
+            <div class="journey-quote-box">
+              <p class="quote-text" data-i18n="journey.quote">"Combining rigorous engineering problem solving with a commitment to Kaizen and cultural adaptability."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS & ACHIEVEMENTS (TIMELINE VIEW) -->
+    <section id="timeline" class="timeline-section scroll-reveal">
+      <div class="section-container">
+        <h2 class="section-title" data-i18n="timeline.title">Education & Certifications</h2>
+        <p class="section-subtitle" data-i18n="timeline.subtitle">My formal academic track and verified professional credentials</p>
+        
+        <div class="timeline-layout-grid">
+          
+          <!-- Education Column -->
+          <div class="timeline-col">
+            <h3 class="col-heading"><i class="fa-solid fa-graduation-cap header-icon"></i> <span data-i18n="timeline.educationHeader">Education</span></h3>
+            <div class="timeline-items-wrapper">
+              <div class="timeline-node-card">
+                <span class="timeline-node-date">2022 - 2026 (Expected)</span>
+                <h4>SRM University AP</h4>
+                <p class="node-subtitle" data-i18n="timeline.gradDate">Expected Graduation: June 2026</p>
+                <p class="node-specialty"><strong>Bachelor of Technology (B.Tech)</strong></p>
+                <p class="node-specialty">Computer Science & Engineering</p>
+                <div class="grade-badge" data-i18n="timeline.cgpa">CGPA: 8.66 / 10</div>
+                
+                <div class="coursework-block">
+                  <h5 data-i18n="timeline.coursework">Relevant Coursework:</h5>
+                  <div class="coursework-tags">
+                    <span data-i18n="timeline.ds">Data Structures</span>
+                    <span data-i18n="timeline.algo">Algorithms</span>
+                    <span data-i18n="timeline.dbms">Database Management Systems</span>
+                    <span data-i18n="timeline.se">Software Engineering</span>
+                    <span data-i18n="timeline.ml">Machine Learning</span>
+                    <span data-i18n="timeline.cn">Computer Networks</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications Column -->
+          <div class="timeline-col">
+            <h3 class="col-heading"><i class="fa-solid fa-certificate header-icon"></i> <span data-i18n="timeline.certHeader">Certifications</span></h3>
+            <div class="timeline-items-wrapper">
+              <!-- Cert 1 -->
+              <div class="timeline-node-card">
+                <span class="timeline-node-date">2025</span>
+                <h4 data-i18n="timeline.mongoTitle">MongoDB Associate Developer</h4>
+                <p class="node-subtitle" data-i18n="timeline.mongoOrg">MongoDB University</p>
+                <div class="cert-verify-badge"><i class="fa-solid fa-circle-check"></i> Verified NoSQL Skills</div>
+              </div>
+              <!-- Cert 2 -->
+              <div class="timeline-node-card">
+                <span class="timeline-node-date">2023</span>
+                <h4 data-i18n="timeline.pythonTitle">The Joy of Computing Using Python</h4>
+                <p class="node-subtitle" data-i18n="timeline.pythonOrg">NPTEL</p>
+              </div>
+              <!-- Cert 3 -->
+              <div class="timeline-node-card">
+                <span class="timeline-node-date">2024</span>
+                <h4 data-i18n="timeline.jlptTitle">Japanese Language Proficiency Test (JLPT N3)</h4>
+                <p class="node-subtitle" data-i18n="timeline.jlptOrg">Japan Foundation / JEES</p>
+                <div class="cert-verify-badge jp-verify-badge"><i class="fa-solid fa-circle-check"></i> Bilingual Certified</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ACHIEVEMENTS block inside timeline area -->
+        <div class="achievements-showcase">
+          <h3 class="achievements-heading" data-i18n="achievements.title">Key Achievements</h3>
+          <ul class="achievements-list">
+            <li>
+              <div class="ach-icon"><i class="fa-solid fa-trophy"></i></div>
+              <span data-i18n="achievements.jee">Qualified JEE Advanced (highly competitive national entrance exam in India)</span>
+            </li>
+            <li>
+              <div class="ach-icon"><i class="fa-solid fa-rocket"></i></div>
+              <span data-i18n="achievements.iist">Received admission opportunity from Indian Institute of Space Science and Technology (IIST)</span>
+            </li>
+            <li>
+              <div class="ach-icon"><i class="fa-solid fa-chart-simple"></i></div>
+              <span data-i18n="achievements.cgpa">Maintained a high academic standing with CGPA 8.66/10 at SRM University AP</span>
+            </li>
+            <li>
+              <div class="ach-icon"><i class="fa-solid fa-language"></i></div>
+              <span data-i18n="achievements.jlpt">Successfully certified Japanese Language Proficiency Test (JLPT) N3</span>
+            </li>
+            <li>
+              <div class="ach-icon"><i class="fa-solid fa-cubes"></i></div>
+              <span data-i18n="achievements.mongo">Certified MongoDB Associate Developer demonstrating NoSQL proficiency</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAREER OBJECTIVE BLOCK -->
+    <section class="career-objective-section scroll-reveal">
+      <div class="section-container">
+        <div class="career-card">
+          <h3 data-i18n="career.title">Career Objective</h3>
+          <p data-i18n="career.text">To contribute as a software engineer by combining technical expertise, continuous learning, and collaborative problem-solving to create reliable software solutions and long-term value for organizations and society.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section scroll-reveal">
+      <div class="section-container">
+        <h2 class="section-title" data-i18n="contact.title">Get in Touch</h2>
+        <p class="section-subtitle" data-i18n="contact.subtitle">Looking for an energetic developer or want to discuss opportunities? Let's connect!</p>
+        
+        <div class="contact-grid">
+          <!-- Form -->
+          <div class="contact-form-container">
+            <form id="portfolio-contact-form" class="premium-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name" data-i18n="contact.nameLabel">Your Name</label>
+                  <input type="text" id="contact-name" required placeholder="John Doe" class="form-input">
+                </div>
+                <div class="form-group">
+                  <label for="contact-email" data-i18n="contact.emailLabel">Email Address</label>
+                  <input type="email" id="contact-email" required placeholder="john@example.com" class="form-input">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="contact-company" data-i18n="contact.companyLabel">Company / Organization</label>
+                <input type="text" id="contact-company" placeholder="Google Inc." class="form-input">
+              </div>
+              <div class="form-group">
+                <label for="contact-message" data-i18n="contact.messageLabel">Your Message</label>
+                <textarea id="contact-message" rows="5" required placeholder="Hello Venkata, we would love to discuss software engineering roles at..." class="form-input"></textarea>
+              </div>
+              
+              <div class="form-status-container">
+                <div id="form-success" class="form-status success" style="display:none;" data-i18n="contact.successMsg">Message sent successfully! Thank you.</div>
+                <div id="form-error" class="form-status error" style="display:none;" data-i18n="contact.errorMsg">Error sending message. Please try again.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit">
+                <span data-i18n="contact.submitBtn">Send Message</span> <i class="fa-solid fa-paper-plane send-icon"></i>
+              </button>
+            </form>
+          </div>
+
+          <!-- Details Card -->
+          <div class="contact-info-card">
+            <h3 data-i18n="contact.infoTitle">Contact Details</h3>
+            
+            <div class="info-list">
+              <div class="info-card-item">
+                <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="info-texts">
+                  <span class="label" data-i18n="contact.email">Email</span>
+                  <span class="value"><a href="mailto:manikanta.venkata@outlook.com">manikanta.venkata@outlook.com</a></span>
+                </div>
+              </div>
+
+              <div class="info-card-item">
+                <div class="info-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                <div class="info-texts">
+                  <span class="label" data-i18n="contact.linkedin">LinkedIn</span>
+                  <span class="value"><a href="https://linkedin.com/in/manikanta-venkata" target="_blank">linkedin.com/in/manikanta-venkata</a></span>
+                </div>
+              </div>
+
+              <div class="info-card-item">
+                <div class="info-icon"><i class="fa-brands fa-github"></i></div>
+                <div class="info-texts">
+                  <span class="label" data-i18n="contact.github">GitHub</span>
+                  <span class="value"><a href="https://github.com/manikanta-venkata" target="_blank">github.com/manikanta-venkata</a></span>
+                </div>
+              </div>
+
+              <div class="info-card-item">
+                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="info-texts">
+                  <span class="label" data-i18n="contact.location">Location</span>
+                  <span class="value" data-i18n="contact.locationVal">Andhra Pradesh, India</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Recruiter-focused notice -->
+            <div class="recruiter-notice-box">
+              <i class="fa-solid fa-circle-info notice-info-icon"></i>
+              <p>Bilingual (English / Japanese N3) candidate open to immediate internship, graduate program, and full-time software engineering recruitment globally and in Japan (relocation-ready).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="logo-box">VM</span>
+        <span>Venkata Manikanta</span>
+      </div>
+      <div class="footer-center">
+        <p>&copy; 2026 Venkata Manikanta. <span data-i18n="footer.rights">All Rights Reserved.</span></p>
+        <p class="aesthetic-byline" data-i18n="footer.designed">Designed with modern Japanese corporate aesthetics.</p>
+      </div>
+      <div class="footer-socials">
+        <a href="https://github.com/manikanta-venkata" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/manikanta-venkata" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:manikanta.venkata@outlook.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Unified JS Scripts -->
+  <script src="js/locales.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
