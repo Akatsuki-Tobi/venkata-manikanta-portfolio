@@ -700,6 +700,19 @@ body.light-theme .jp-watermark {
   font-size: 2.2rem;
   margin-bottom: 16px;
 }
+.avatar-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+  object-fit: cover;
+  margin-bottom: 16px;
+  transition: var(--transition-smooth);
+}
+.avatar-img:hover {
+  transform: scale(1.05);
+  border-color: var(--accent-blue);
+}
 .sidebar-title {
   font-size: 0.8rem;
   color: var(--text-muted);
